@@ -1,0 +1,147 @@
+body {
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#rp {
+    box-shadow: oldlace;
+    border: 2px solid black;
+    border-radius: 10px;
+} 
+
+/*=======================Profile image et p =======================*/
+.profile-container {
+    text-align: center;
+    margin-bottom: 20px;
+    display: block;
+    justify-content: center;
+}
+
+.profile-container img {
+    width: 120px; /* Taille de l’image */
+    height: 120px;
+    border-radius: 50%; /* Bords arrondis (cercle) */
+    object-fit: cover;  /* Pour bien cadrer l’image */
+    display: block;
+    margin: 0 auto;
+}
+
+.profile-container p {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/*=================================================================*/
+
+
+.module {
+    border-top: 2px solid black ;
+    padding: 10px;
+}
+
+
+.matiere {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+label {
+    width: 35%;
+    margin-bottom: 3px;
+}
+
+input {
+    width: 20%;
+    margin-bottom: 3px;
+}
+
+span {
+    width: 15%;
+}
+
+#button {
+    width: 98%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+button {
+    font-size: 2rem;
+    font-weight: 800;
+    background-color: green;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.resultatfinal {
+    font-weight: 600;
+
+}
+
+
+
+/*======================La reponsivité =========================*/
+
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    #rp {
+        width: 100%;
+        border-radius: 0;
+        border: none;
+    }
+
+    .matiere {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 10px;
+    }
+
+    label, input, span {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    input {
+        font-size: 1rem;
+    }
+
+    .profile-container img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .profile-container p {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    button {
+        font-size: 1.2rem;
+        padding: 10px 20px;
+    }
+
+    .resultatfinal {
+        text-align: center;
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+}
